@@ -1,0 +1,66 @@
+:root {
+    --gold: #D4AF37;
+    --dark-gold: #996515;
+    --bg-dark: #121212;
+    --card-dark: #1e1e1e;
+    --text-white: #ffffff;
+    --bg-light: #f4f4f4;
+    --card-light: #ffffff;
+    --text-black: #222;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+
+body.dark-mode { background: var(--bg-dark); color: var(--text-white); }
+body.light-mode { background: var(--bg-light); color: var(--text-black); }
+
+.container { max-width: 800px; margin: 50px auto; padding: 20px; }
+
+header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; }
+.logo { font-size: 24px; font-weight: bold; color: var(--gold); }
+.logo span { color: #fff; }
+body.light-mode .logo span { color: #000; }
+
+#theme-toggle { background: var(--gold); border: none; padding: 10px 15px; border-radius: 50%; cursor: pointer; color: #fff; }
+
+.quiz-box {
+    background: var(--card-dark);
+    padding: 30px;
+    border-radius: 20px;
+    border: 1px solid var(--gold);
+    box-shadow: 0 10px 30px rgba(212, 175, 55, 0.1);
+}
+body.light-mode .quiz-box { background: var(--card-light); border: 1px solid #ccc; }
+
+.stats { display: flex; justify-content: space-between; margin-bottom: 20px; font-weight: bold; }
+.timer { color: #ff4d4d; }
+
+.progress-container { background: #444; height: 8px; border-radius: 10px; margin-bottom: 30px; }
+.progress-bar { 
+    background: linear-gradient(90deg, var(--dark-gold), var(--gold)); 
+    width: 0%; height: 100%; border-radius: 10px; transition: 0.3s;
+}
+
+#question { margin-bottom: 20px; font-size: 22px; }
+
+.options-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+
+.option {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid #444;
+    padding: 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.option:hover { border-color: var(--gold); background: rgba(212, 175, 55, 0.1); }
+.correct { background: #2ecc71 !important; border-color: #2ecc71 !important; color: white; }
+.wrong { background: #e74c3c !important; border-color: #e74c3c !important; color: white; }
+
+.btn-main {
+    background: linear-gradient(45deg, var(--dark-gold), var(--gold));
+    color: white; border: none; padding: 12px 25px; border-radius: 8px;
+    cursor: pointer; font-weight: bold; margin-top: 20px; width: 100%;
+}
+
+.hide { display: none; }
